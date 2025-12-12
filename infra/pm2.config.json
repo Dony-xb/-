@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "name": "collab-server",
+      "script": "dist/index.js",
+      "cwd": "./server",
+      "instances": 1,
+      "exec_mode": "fork",
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  ]
+}
